@@ -2,10 +2,10 @@
 layout = 'landing_page'
 image = 'images/headshot.jpg'
 
-[[roles_current]]
-  text = "Solutions Architect @ [NVIDIA](https://www.nvidia.com/)"
+bio_snapshot = "I build practical computing systems that help people do better work. At NVIDIA, I use my human-centered design background to help developers build full-stack agentic AI applications. I also engage in teaching and consulting through hands-on enablement workshops and technical advising."
 
-bio_snapshot = "I am a researcher and AI architect exploring the intersection of human-computer interaction, machine learning, and collaborative generative systems."
+[[roles_current]]
+  text = "Senior Solutions Architect @ [NVIDIA](https://www.nvidia.com/)"
 +++
 
-AI Architect • HCI Scientist • UX Researcher
+AI Architect • HCI Researcher • Full-Stack Developer

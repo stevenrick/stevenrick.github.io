@@ -23,6 +23,7 @@
 
             <div class="hero-buttons">
                 <a href="/about/" class="btn-primary">Read Full Bio →</a>
+                <a href="/cv/SRick_CV.pdf" class="btn-secondary">Full CV</a>
                 <div class="dropdown">
                     <a href="javascript:void(0)" class="btn-secondary dropdown-trigger" aria-expanded="false"
                         aria-haspopup="true">Explore My Work <span class="chevron">▾</span></a>
@@ -35,8 +36,8 @@
         </div>
     </div>
 
-    <div class="landing-page-image fade-in-up wait-2">
-        <img class="profile-floating" src="{{ .Params.image }}" alt="{{ .Site.Params.head.author | default " Profile"
+    <div class="landing-page-image">
+        <img src="{{ .Params.image }}" alt="{{ .Site.Params.head.author | default " Profile"
             }}" width="221" height="331">
     </div>
 </div>

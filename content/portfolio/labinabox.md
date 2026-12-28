@@ -34,7 +34,7 @@ weight = 8
 ## Artifacts
 
 - [Provider interaction with the electronic health record: The effects on patient-centered communication in medical encounters](https://doi.org/10.1016/j.pec.2014.05.004)
-- [LAB-IN-A-BOX: semi-automatic tracking of activity in the medical office](https://link.springer.com/article/10.1007/s00779-014-0821-0)
+- [LAB-IN-A-BOX: semi-automatic tracking of activity in the medical office](https://doi.org/10.1007/s00779-014-0821-0). *Personal and Ubiquitous Computing, 19(2), 317–334 (2015).*
 - [Eyes on the clinic: Accelerating meaningful interface analysis through unobtrusive eye tracking](https://ieeexplore.ieee.org/document/7349400)
 - [Strategizing EHR use to achieve patient-centered care in exam rooms: a qualitative study on primary care providers](https://doi.org/10.1093/jamia/ocv142)
 - [Physician activity during outpatient visits and subjective workload](https://doi.org/10.1016/j.jbi.2017.03.011)

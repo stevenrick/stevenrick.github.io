@@ -48,5 +48,3 @@ weight = 1
 - Semantic Clustering and NLP Heuristics
 - Empirical Crowdsourced Experiments (Prolific, Qualtrics)
 - Usage Behavior Analysis
-
-### This work is still ongoing! Stay tuned for more updates!

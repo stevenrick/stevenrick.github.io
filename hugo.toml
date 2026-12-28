@@ -5,8 +5,8 @@ theme = 'stevenrick'
 
 [params.head]
     author = "Steven R. Rick"
-    description = "Personal website of Steven R. Rick"
-    keywords = ["Steven R. Rick", "Solutions Engineer", "HCI Scientist", "UX Researcher"]
+    description = "Steven R. Rick, Senior Solutions Architect at NVIDIA and HCI scientist building practical human-AI systems."
+    keywords = ["Steven R. Rick", "Senior Solutions Architect", "AI Architect", "HCI Scientist", "Human-AI Systems", "UX Research"]
 
 [params.navigation]
     show_navigation = true

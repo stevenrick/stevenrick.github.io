@@ -1,6 +1,6 @@
 # Steven Rick Custom Theme
 
-A completely detached, self-contained Hugo theme powering [stevenrick.com](https://stevenrick.com). It was originally built on top of the [Barks theme](https://github.com/timothygebhard/barks) but has been decoupled to allow unimpeded customization.
+A self-contained Hugo theme powering [stevenrick.com](https://stevenrick.com).
 
 ## Features
 
@@ -64,24 +64,21 @@ Description [Link →](https://example.com)
 
 ### Landing Page
 
-Set the layout in `content/_index.md`:
+The landing page reads `bio_snapshot` and `roles_current` from
+`content/_index.md` front matter and uses the Markdown body as its tagline:
 
 ```markdown
 +++
 layout = 'landing_page'
 image = 'images/headshot.jpg'
+
+bio_snapshot = "Short professional biography."
+
+[[roles_current]]
+  text = "Role @ [Organization](https://example.com)"
 +++
 
 Tagline
-
-## Current
-- Item
-
-## Prior
-- Item
-
----
-Call to action text
 ```
 
 ## Customization
@@ -101,7 +98,9 @@ All styling respects the color variables defined in your main `hugo.toml`:
 
 ## Architecture
 
-This theme is completely standalone. All internal files are integrated into a single cohesive structure located at `themes/stevenrick`. You can freely modify `assets/*.scss` and `layouts/` directly without worrying about inheritance overrides causing complex CSS bugs.
+The theme lives in `themes/stevenrick`, with styles in `assets/*.scss` and
+templates in `layouts/`. It uses these files directly without inheriting
+templates or styles from another theme.
 
 ## Credits
 

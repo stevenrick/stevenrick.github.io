@@ -41,5 +41,3 @@ weight = 2
 - Rapid Prototyping
 - Empirical Crowdsourced Experiments (Prolific, Empirica.ly)
 - Usage Behavior Analysis
-
-### This work is still ongoing! Stay tuned for more updates!

@@ -12,7 +12,6 @@ weight = 5
 ## Outcomes
 
 - In six months, my team of 5 went from an idea to a fully functional automatic clinical documentation system.
-- This work led Microsoft to [acquire Nuance](https://news.microsoft.com/2022/03/04/microsoft-completes-acquisition-of-nuance-ushering-in-new-era-of-outcomes-based-ai/) to strengthen their position in conversational AI and ambient intelligence.
 
 ## Details
 

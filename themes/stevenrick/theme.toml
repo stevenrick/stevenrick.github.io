@@ -1,6 +1,6 @@
 name = "Steven Rick Theme"
 license = "MIT"
-description = "A custom standalone Hugo theme for Steven Rick's academic personal portfolio. Originally derived from the Barks theme."
+description = "A custom standalone Hugo theme for Steven Rick's academic personal portfolio."
 homepage = "https://stevenrick.com/"
 demosite = "https://stevenrick.com/"
 tags = ["academic", "portfolio", "personal", "minimal", "responsive", "publications"]
