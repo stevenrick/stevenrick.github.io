@@ -1,0 +1,177 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[top=0.625in,bottom=0.5in,left=0.5in,right=0.5in]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{ulem}
+
+\defaultfontfeatures{}
+\setmainfont{Calibri.ttf}[
+  BoldFont=Calibrib.ttf,
+  ItalicFont=Calibrii.ttf,
+  BoldItalicFont=Calibriz.ttf,
+  Mapping={},
+  Ligatures=NoCommon
+]
+\hypersetup{pdftitle={Steven R. Rick, Ph.D},pdfauthor={Steven R. Rick},colorlinks=true,urlcolor=[HTML]{1155CC}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\widowpenalty=10000
+\clubpenalty=10000
+
+\newcommand{\cvparagraph}[4]{%
+  \par\begingroup
+  \fontsize{#1bp}{#2bp}\selectfont
+  \leftskip=#3in
+  \noindent #4\par
+  \endgroup
+}
+\newcommand{\cvsection}[1]{\cvparagraph{14}{17.09}{0}{\textbf{#1}}\nopagebreak}
+\newcommand{\cventry}[1]{\cvparagraph{12}{14.65}{0.25}{#1}}
+\newcommand{\cvdate}[1]{\cvparagraph{10}{12.21}{0.5}{#1}}
+\newcommand{\cvdegree}[1]{\cvparagraph{12}{14.65}{0.5}{#1}}
+\newcommand{\cvdetail}[1]{\cvparagraph{10}{12.21}{0.75}{#1}}
+\newcommand{\cvitem}[1]{\cvparagraph{10}{12.21}{0.5}{\llap{\makebox[0.25in][l]{-}}#1}}
+\newcommand{\cvblank}{\cvparagraph{10}{12.21}{0}{\strut}}
+
+\begin{document}
+\begingroup
+\centering
+\fontsize{16bp}{19.54bp}\selectfont
+Steven R. Rick, Ph.D\par
+\fontsize{10bp}{12.21bp}\selectfont
+\href{https://stevenrick.com}{\uline{https://stevenrick.com}}\par
+\endgroup
+
+\cvsection{Professional Experience}
+\cventry{Postdoctoral Research Associate, Massachusetts Institute of Technology, Cambridge, MA, USA}
+\cvdate{September 2022 - Present}
+\cventry{Research Software Development Engineer, Microsoft Research, Redmond, WA, USA}
+\cvdate{June 2017 - December 2017}
+\cventry{Graduate Student Intern, IBM Research, Yorktown Heights, NY, USA}
+\cvdate{June 2016 - September 2016}
+\cventry{Graduate Student Researcher, University of California, La Jolla, CA, USA}
+\cvdate{September 2015 - August 2022}
+\cventry{Volunteer Research Staff, University of California, San Diego, La Jolla, CA, USA}
+\cvdate{June 2014 - September 2015}
+\cventry{Research Assistant, Veterans Medical Research Foundation, San Diego, CA, USA}
+\cvdate{July 2013 - October 2015}
+\cventry{Product Development Intern, CliniComp, Intl., San Diego, CA, USA}
+\cvdate{July 2012 - December 2012}
+
+\cvsection{Teaching Experience}
+\cventry{Teaching Assistant, CSE 194 - Race, Gender, and Computing, UC San Diego, CA}
+\cvdate{March 2021 - June 2021}
+\cventry{Teaching Assistant, CSE 190/291, Human-Centered Computing for Healthcare, UC San Diego, CA}
+\cvdate{January 2020 - March 2020}
+\cventry{Assistant Instructor, CSE 190/291, Human-Computer Interaction for Healthcare, UC San Diego, CA}
+\cvdate{January 2015 - March 2015}
+
+\cvsection{Education}
+\cventry{University of California, San Diego}
+\cvdegree{Ph.D. Computer Science}
+\cvdetail{Specialization: Human-Centered Design}
+\cvdegree{M.S. Computer Science}
+\cvdegree{B.S. Cognitive Science}
+\cvdetail{Specialization: Human-Computer Interaction}
+\cvdetail{Minor: Psychology}
+
+\cvsection{Patents}
+\cvitem{Alice Cai, Thomas W. Malone, Yanxia Zhang, Alexandre Filipowicz, Matthew K. Hong, \textbf{Steven R. Rick}, and Heishiro Toyoda. "System and method for visual content generation and iteration." U.S. Patent US-20240273308-A1. Filed August 2024.}
+
+\cvsection{Publications}
+\cvitem{\textbf{Steven R. Rick}, Jennifer Heyman, Pablo Paredes, Matthew Hong, and Thomas Malone. “How far afield should you go when being creative? Semantic area as a metric of AI's effects on creative ideation.” In Proceedings of ICCC 2025, International Conference on Computational Creativity. June 2025.}
+\cvitem{Alice Cai, \textbf{Steven R. Rick}, Jennifer Heyman, Yanxia Zhang, Alexandre Filipowicz, Matthew Hong, Matthew Klenk, and Thomas Malone. “DesignAID: Assessing the effect of Semantic Diversity and Generative AI on Early Design Ideation” Journal of Collective Intelligence. In Press.}
+\cvitem{Jennifer L. Heyman, \textbf{Steven R. Rick}, Gianni Giacomelli, Haoran Wen, Robert J. Laubacher, Nancy Taubenslag, Pranav Ragupathy, Jared Curhan, Thomas W. Malone, Max Sina Knicker, and Younes Jeddi. “Supermind Ideator: How scaffolding Human-AI collaboration can increase creativity.” Journal of Collective Intelligence, October 2024.}
+\cvitem{Robert Laubacher, Jennifer Heyman, \textbf{Steven R. Rick}, Younes Jeddi, Thomas Hancock, Terry Huang, Nitu Nivedita, and Thomas W. Malone. “Using Supermind Design and Generative AI to reinvent the Future of Work.” MIT and Accenture Convergence Initiative White Paper, July 2024.}
+\cvblank
+\cvblank
+\newpage
+\cvitem{Jennifer L. Heyman, \textbf{Steven R. Rick}, Gianni Giacomelli, Haoran Wen, Robert J. Laubacher, Nancy Taubenslag, Max Sina Knicker, Younes Jeddi, Pranav Ragupathy, Jared Curhan, and Thomas Malone. “Supermind Ideator: How Scaffolding Human-AI Collaboration Can Increase Creativity.” In Proceedings of CI 2024, ACM Collective Intelligence Conference, Boston, Massachusetts, USA. June 2024.}
+\cvitem{Alice Cai, \textbf{Steven R. Rick}, Jennifer Heyman, Yanxia Zhang, Alexandre Filipowicz, Matthew Hong, Matthew Klenk, and Thomas Malone. “DesignAID: Using Generative AI and Semantic Diversity for Design Inspiration.” In Proceedings of CI 2023, ACM Collective Intelligence Conference, Delft, Netherlands. November 2023. \textbf{Best Paper Award}}
+\cvitem{Janice Sabin, Nadir Weibel, Reggie Casanova-Perez, Colleen Emmenegger, Wanda Pratt, Cezanne Lane, Cindy Schairer, \textbf{Steven R. Rick}, Erin Beneteau, and Andrea Hartzler. “Developing a Healthcare Equity Tool: Combining Technology and Stakeholder Engagement to Uncover Hidden Bias in Patient-Provider Interactions.” In 2021 Annual Research Meeting. AcademyHealth, 2021.}
+\cvitem{Cedric D Whitney, Teresa Naval, Elizabeth Quepons, Simrandeep Singh, \textbf{Steven R. Rick}, Lilly Irani. “HCI Tactics for Politics from Below: Meeting the Challenges of Smart Cities.” In Proceedings of CHI 2021, ACM CHI Conference on Human Factors in Computing Systems, Yokohama, Japan. May 2021.}
+\cvitem{Reggie Casanova-Perez, Cezanne Lane, Erin Beneteau, \textbf{Steven R. Rick}, Wanda Pratt, Janice Sabin, Nadir Weibel, Andrea L. Hartzler. “UnBIASED: Understanding Biased patient-provider Interaction and Supporting Enhanced Discourse.” In Proceedings of AMIA 2020, American Medical Informatics Association Annual Conference, Virtual/Online. November 2020.}
+\cvitem{\textbf{Steven R. Rick}, Erin Beneteau, Reggie Casanova-Perez, Cezanne Lane, Colleen Emmenegger, Janice Sabin, Wanda Pratt, Andrea Hartzler, Nadir Weibel, “Cognitive Bias in Patient-Provider Communication: Sensing and Design to Reduce Health Disparities.” In Proceedings of the CHI 2020 Workshop on Detection and Design for Cognitive Biases in People and Computing Systems, Honolulu, HI, USA, April 2020.}
+\cvitem{\textbf{Steven R. Rick}, Aaron P. Goldberg, and Nadir Weibel, “SleepBot: encouraging sleep hygiene using an intelligent chatbot.” In Proceedings of IUI 2019, ACM International Conference on Intelligent User Interfaces, Los Angeles, CA, USA, March 2019.}
+\cvitem{\textbf{Steven R. Rick}, Shubha Bhaskaran, Yajie Sun, Sarah McEwen, and Nadir Weibel, “NeuroPose: geriatric rehabilitation in the home using a webcam and pose estimation.” In Proceedings of IUI 2019, ACM International Conference on Intelligent User Interfaces, Los Angeles, CA, USA, March 2019.}
+\cvitem{Lars Müller, \textbf{Steven R. Rick}, Nadir Weibel, Robert E El-Kareh, Eliah Aronoff Spencer, “Diagnostic Distance: A computational Approach to Diagnostic Differences.” In Proceedings of AMIA 2018, American Medical Informatics Association, Annual Symposium, San Francisco, USA, November 2018.}
+\cvitem{Richard L Street, Lin Liu, Neil J Farber, Yunan Chen, Alan Calvitti, Nadir Weibel, Mark T. Gabuzda, Kristin Bell, Barbara Gray, \textbf{Steven R. Rick}, Shazia Ashfaq, Zia Agha, “Keystrokes, mouse clicks, and gazing at the computer: how physician interaction with the EHR affects patient participation.” Journal of General Internal Medicine, April 2018.}
+\cvitem{\textbf{Steven R. Rick}, Vish Ramesh, Danilo Gasques Rodrigues, and Nadir Weibel, “Pervasive Sensing in Healthcare: From Observing and Collecting to Seeing and Understanding.” In Proceedings of WISH, Workshop on Interactive System for Healthcare, CHI 2017, Denver, CO, USA, May 2017.}
+\cvitem{Danilo Gasques, Ankur Jain, \textbf{Steven R. Rick}, Shangley Liu, Preetham Suresh, Nadir Weibel. “Exploring Mixed Reality in Specialized Surgical Environments.” In Proceedings of CHI 2017, ACM CHI Conference on Human Factors in Computing Systems, Denver, CO, USA, May 2017.}
+\cvitem{Alan Calvitti, Harry Hochheiser, Shazia Ashfaq, Kristen Bell, Yunan Chen, Robert El Kareh, Mark T. Gabuzda, Lin Liu, Sara Mortensen, Braj Pandey, \textbf{Steven R. Rick}, Richard Street, Nadir Weibel, Charlene Weir, and Zia. Agha, “Physician Activity During Outpatient Visits and Subjective Workload.” Journal of Biomedical Informatics, May 2017.}
+\cvitem{Vish Ramesh, \textbf{Steven R. Rick}, Brett Meyer, Gert Cauwenberghs, Nadir Weibel, “A Neurobehavioral Evaluation System Using 3D Depth Tracking \& Computer Vision: The Case of Stroke-Kinect.” In Proceedings of Neuroscience 2016, San Diego, CA, USA, November 2016.}
+\cvitem{Nadir Weibel, So-One Hwang, \textbf{Steven R. Rick}, Erfan Sayyari, Daniel Lenzen, James Hollan. “Hands that Speak: An Integrated Approach to Studying Complex Human Communicative Body Movements.” In Proceedings of HICSS-49, Hawaii International Conference on System Sciences, Kauai, HI, USA, January 2016.}
+\cvitem{So-One Hwang, \textbf{Steven R. Rick}, Erfan Sayyari, Daniel Lenzen, Nadir Weibel. “The signals of communicative efficiency and linguistic organization: findings from depth sensor skeleton tracking.” In Proceedings of TISLR 12, 12th Theoretical Issues in Sign Language Research Conference, Melbourne, Australia, January 2016.}
+\cvitem{Adam Rule, \textbf{Steven R. Rick}, Michael Chiu, Philip Rios, Shazia Ashfaq, Alan Calvitti, Wesley Chan, Nadir Weibel, Zia Agha. “Validating free-text order entry for a note-centric EHR.” In Proceedings of AMIA 2015, American Medical Informatics Association, Annual Symposium, San Francisco, USA, November 2015.}
+\cvitem{Nadir Weibel, \textbf{Steven R. Rick}, Colleen Emmenegger, Shazia Ashfaq, Alan Calvitti, Zia Agha. “LAB-IN-A-BOX: Semi-Automatic Tracking of Activity in the Medical Office.” Journal of Personal and Ubiquitous Computing - Health, pages 11-18, August 2014.}
+\newpage
+\cvitem{Alan Calvitti, Nadir Weibel, Harry Hochheiser, Lin Liu, Kai Zheng, Charlene Weir, Shazia Ashfaq, \textbf{Steven R. Rick}, Zia Agha, Barbara Gray. “Can eye tracking and EHR mouse activity tell us when clinicians are overloaded?” Human Factors Quarterly, Veteran Health Administration, September 2014.}
+
+\cvsection{Invited Talks}
+\cvitem{\textbf{Steven R. Rick}. “Collective Creativity - Designing Creative Human-Computer Teams.” Microsoft Research, Cambridge, UK, January 2025.}
+\cvitem{\textbf{Steven R. Rick}. “Creative Superminds: Designing with AI to Augment Human Creativity.” School of Collective Intelligence Seminar, Mohammed VI Polytechnic University, Morocco, May 2024.}
+
+\cvsection{Presentations}
+\cvitem{\textbf{Steven R. Rick}. “Human Signals in Healthcare - Overview of human sensing and the possibilities for computational intervention.” Technology and Innovation in Aging Symposium, San Diego, USA, May 2019.}
+\cvitem{\textbf{Steven R. Rick}. “Applications for Human Sensing in Healthcare.” Technology and Innovation in Aging Symposium, San Diego, USA, June 2018.}
+\cvitem{\textbf{Steven R. Rick}. “Improving Clinical Communication and Coordination in Surgery with Ubiquitous Sensing.” Doctoral Consortium, 6th Workshop on Uniting the Californias, 1st Summer School on Pervasive Computing Interaction for Binational Challenges, CICESE, Ensenada, Mexico, September 2017.}
+\cvitem{\textbf{Steven R. Rick}. “Understanding Physician-EMR Interaction through in-situ Eye-Tracking.” NLM Trainee Conference, San Diego, USA, June 2017.}
+\cvitem{\textbf{Steven R. Rick}. “Making Sense of In-Situ Eye Tracking.” ETH Zürich Winter School: Eye Tracking – Experimental Design, Implementation, and Analysis, Monte Verità, Switzerland, January 2016.}
+\cvitem{\textbf{Steven R. Rick}, Richard Street, Alan Calvitti, Shazia Ashfaq, Zia Agha, Nadir Weibel. “Understanding Patient-Physician Communication and Turn-taking Patterns with Directional Microphone Arrays.” In Abstracts of ICCH 2015, International Conference on Communication in Healthcare, New Orleans, USA, October 2015.}
+\cvitem{Alan Calvitti, \textbf{Steven R. Rick}. “Measuring Redundancy in EHR Data and Workflow.” Healthcare Information and Management Systems Society Conference, Chicago, USA, April 2015.}
+
+\cvsection{Awards / Grants}
+\cventry{Interdisciplinary Research Group Grant}
+\cvdate{September 2018 - June 2020}
+\cventry{Doctoral Award for Excellence in Contributions to Diversity}
+\cvdate{June 2018}
+\cventry{Biomedical Informatics Training Fellowship, NIH NLM T15LM011271}
+\cvdate{September 2016 - December 2019}
+\cvparagraph{12}{14.65}{0}{\hspace*{0.25in}Frontiers of Innovation Scholar, FISP 3-G3133}
+\cvdate{September 2016 - June 2018}
+
+\cvsection{Service}
+\cventry{Doctoral Consortium Co-Chair, 2025 ACM Collective Intelligence Conference}
+\cvdate{October 2024 - Present}
+\cventry{Co-Organizer, Dagstuhl Seminar 25442 - Augmenting Human Creativity with AI}
+\cvdate{August 2024 - Present}
+\cventry{Committee Member and Group Lead, EECS Committee for Diversity, Equity, and Inclusion}
+\cvdate{September 2024 - June 2025}
+\cventry{Panel Organizer/Moderator, Sage-ACM Collective Intelligence Journal}
+\cvdate{May 2024}
+\cvparagraph{12}{14.65}{0}{\hspace*{0.25in}JEDI Ambassador, 2023 ACM UbiComp Conference}
+\cvdate{September 2023}
+\cventry{3C Fellow, Cultural Competence in Computing - Cohort 1}
+\cvdate{September 2020 - June 2022}
+\cventry{Treasurer, Graduate Women in Computing}
+\cvdate{September 2019 - June 2020}
+\cventry{Invited Panelist, Artificial Intelligence, Business, and the Future}
+\cvdate{May 2019}
+\cvblank
+\newpage
+\cventry{Presenter, UC Campus Climate Conference}
+\cvdate{February 2019}
+\cventry{Panel Organizer/Moderator, IGNITE - UCSD Innovator \& Entrepreneur Conference}
+\cvdate{February 2019}
+\cvparagraph{12}{14.65}{0}{\hspace*{0.25in}Student Volunteer Co-Chair, 2020 ACM UbiComp Conference}
+\cvdate{October 2018 - September 2020}
+\cventry{Assistant to General Chairs, 2020 ACM CHI Conference}
+\cvdate{May 2018 - October 2018}
+\cventry{Awareness Subcommittee Co-Lead, CSE Department DEI Committee}
+\cvdate{September 2017 - June 2020}
+\cventry{Vice President, Graduate Women In Computing}
+\cvdate{September 2017 - June 2019}
+\cventry{Executive Committee Volunteer, SIGCHI Executive Committee}
+\cvdate{May 2017}
+\cventry{Presenter, Torrey Pines Elementary School Science Discovery Days}
+\cvdate{April 2016 - April 2019}
+\cventry{Mentor, The Preuss School}
+\cvdate{August 2015 - January 2018}
+\cventry{President, UCSD Seadeucers SCUBA Club}
+\cvdate{August 2012 - December 2013}
+\end{document}
