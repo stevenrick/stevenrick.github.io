@@ -6,7 +6,7 @@ draft = false
 layout = 'publications'
 +++
 
-Select works in human-computer interaction, artificial intelligence, and healthcare informatics. [Full CV →](https://drive.google.com/file/d/1MI95BTCKSKNYh1-BvJurPmgLtOsfU3vx/view?usp=sharing)
+Select works in human-computer interaction, artificial intelligence, and healthcare informatics. [Full CV →](/cv/SRick_CV.pdf)
 
 #### 2026
 
